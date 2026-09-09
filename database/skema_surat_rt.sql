@@ -18,3 +18,21 @@ CREATE TABLE IF NOT EXISTS permohonan_surat (
   tanggal_pengajuan DATE NOT NULL,
   dibuat_pada TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+INSERT INTO permohonan_surat (
+  nomor_registrasi,
+  nik_pemohon,
+  nama_pemohon,
+  alamat_blok,
+  rt_rw,
+  kode_jenis,
+  keperluan,
+  status_surat,
+  catatan_ketua,
+  tanggal_pengajuan
+) VALUES
+  ('001/DOM/RT04/X/2026', '1271051408920003', 'Hendra Gunawan', 'Blok A2 No. 11', 'RT 04 / RW 02', 'DOM', 'Pendaftaran sekolah dasar negeri anak', 'Selesai', 'Berkas fotokopi KK sudah diverifikasi', '2026-10-03'),
+  ('002/SKU/RT04/X/2026', '1271055203880007', 'Siti Aminah', 'Blok B1 No. 04', 'RT 04 / RW 02', 'SKU', 'Pengajuan modal mikro warung sembako', 'Disetujui', 'Lokasi usaha berada di depan rumah', '2026-10-08'),
+  ('003/KTM/RT04/X/2026', '1271052107790002', 'Dedi Kurniawan', 'Blok C3 No. 19', 'RT 04 / RW 02', 'KTM', 'Pengurusan keringanan biaya berobat puskesmas', 'Menunggu', NULL, '2026-10-12'),
+  ('004/SKK/RT04/X/2026', '1271056611850004', 'Nurhayati Lubis', 'Blok A4 No. 08', 'RT 04 / RW 02', 'SKK', 'Pengantar pengurusan akta kelahiran anak kedua', 'Disetujui', 'Surat keterangan bidan telah dilampirkan', '2026-10-14'),
+  ('005/DOM/RT04/X/2026', '1271050904950001', 'Bambang Wijaya', 'Blok D1 No. 02', 'RT 04 / RW 02', 'DOM', 'Perubahan alamat domisili untuk pembukaan rekening', 'Menunggu', NULL, '2026-10-18');
