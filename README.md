@@ -36,4 +36,4 @@ Jika memakai Docker, bangun citra lewat `docker build -t si-surat-rt .` lalu jal
 
 ## Lisensi
 
-Proyek ini menggunakan [MIT License](LICENSE), hak cipta (c) 2026 Fauzan Aidil Luthfi.
+Proyek ini menggunakan [Apache License 2.0](LICENSE).
